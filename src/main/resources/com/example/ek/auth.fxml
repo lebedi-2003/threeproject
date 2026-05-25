@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ek.AuthForm">
+   <children>
+      <AnchorPane prefHeight="104.0" prefWidth="600.0" style="-fx-background-color: #7FFF00;">
+         <children>
+            <Label layoutX="209.0" layoutY="26.0" text="Авторизация">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="85.0" fitWidth="109.0" layoutX="14.0" layoutY="10.0">
+               <image>
+                  <Image url="@../../../image/Icon.ico" />
+               </image>
+            </ImageView>
+            <Button fx:id="gostButton" layoutX="494.0" layoutY="66.0" mnemonicParsing="false" style="-fx-background-color: #00FA9A;" text="Войти как Гость" onAction="#gost" />
+         </children>
+      </AnchorPane>
+      <Label layoutX="163.0" layoutY="159.0" text="Логин">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="152.0" layoutY="211.0" text="Пароль">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="voitiButton" layoutX="276.0" layoutY="251.0" mnemonicParsing="false" style="-fx-background-color: #00FA9A;" text="Войти" onAction="#voiti">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <TextField fx:id="loginTF" layoutX="226.0" layoutY="160.0" prefHeight="25.0" prefWidth="165.0" />
+      <PasswordField fx:id="parolPF" layoutX="226.0" layoutY="212.0" prefHeight="25.0" prefWidth="165.0" />
+   </children>
+</AnchorPane>
